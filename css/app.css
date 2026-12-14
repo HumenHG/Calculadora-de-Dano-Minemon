@@ -87,15 +87,6 @@ option { background: var(--surface-2); color: var(--bright); }
 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; min-width: 0; }
 
-/* ── Cabecera ── */
-.topbar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; max-width: 1600px; margin: 0 auto; padding: .9rem .9rem .7rem; }
-.brand { display: flex; align-items: center; gap: .75rem; min-width: 0; }
-.logo { width: 40px; height: 40px; flex: none; border-radius: 50%; border: 3px solid var(--bright); position: relative;
-  background: linear-gradient(var(--a) 0 44%, var(--bright) 44% 56%, var(--surface) 56%); }
-.logo::after { content: ""; position: absolute; inset: 0; margin: auto; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--bright); }
-.brand h1 { font-size: 1.35rem; letter-spacing: .12em; }
-.brand p { font-size: .78rem; color: var(--dim); text-transform: uppercase; letter-spacing: .1em; }
-.actions { display: flex; gap: .5rem; }
 .wrap { max-width: 1600px; margin: 0 auto; padding: 0 .9rem 1.5rem; }
 
 /* ── Campo ── */
@@ -351,6 +342,7 @@ dialog::backdrop { background: rgba(4, 6, 12, .72); backdrop-filter: blur(4px); 
 .pick-text small { color: var(--dim); font-size: .76rem; }
 .pick-group { position: sticky; top: 0; z-index: 1; background: var(--surface); color: var(--gold); font: 700 .72rem var(--display); text-transform: uppercase; letter-spacing: .12em; padding: .5rem .5rem .35rem; }
 
+.actions { display: flex; gap: .5rem; }
 footer { color: var(--dim); font-size: .76rem; padding-top: 1.2rem; text-align: center; }
 .tabs { display: none; }
 
@@ -370,12 +362,6 @@ footer { color: var(--dim); font-size: .76rem; padding-top: 1.2rem; text-align: 
 /* ── Móvil: una sección cada vez y barra inferior ── */
 @media (max-width: 759px) {
   body { padding-bottom: calc(82px + env(safe-area-inset-bottom)); }
-  .topbar { padding: .6rem .6rem .5rem; }
-  .logo { width: 32px; height: 32px; }
-  .brand h1 { font-size: 1.1rem; }
-  .brand p { font-size: .65rem; }
-  .actions span { display: none; }
-  .actions .btn { width: 42px; padding: 0; font-size: 1.15rem; }
   .wrap { padding: 0 .5rem 1rem; }
   .card { padding: .7rem; }
   .panel-body { padding: .65rem; }
@@ -384,6 +370,7 @@ footer { color: var(--dim); font-size: .76rem; padding-top: 1.2rem; text-align: 
   .wrap { display: flex; flex-direction: column; }
   #field { order: 2; margin: .9rem 0 0; }
   footer { order: 3; }
+  .toolbar { order: 0; }
   body:not([data-tab="R"]) #field { display: none; }
 
   .field-main { flex-direction: column; align-items: stretch; gap: .6rem; }

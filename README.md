@@ -1,4 +1,4 @@
-# MINEMON — Simulador de daño
+# Stellar Network — Calculadora de daño
 
 Calculadora de daño Pokémon con el motor de Pokémon Showdown
 ([`@smogon/calc`](vendor/README.md)). Es una web estática: no hay que compilar nada.
@@ -21,6 +21,7 @@ cada Pokémon, sus habilidades y los nombres en español.
 | `js/custom.js` | Formas y cambios propios de Minemon |
 | `js/i18n.js` | Traducciones |
 | `css/app.css` | Diseño (móvil, tablet y escritorio) |
+| `css/stellar.css`, `js/stellar.js` | Tema Stellar: menú, cabecera y animaciones |
 | `vendor/` | Motor de daño |
 | `tests.html` | Pruebas: ábrelo en el navegador |
 
@@ -38,3 +39,8 @@ cada Pokémon, sus habilidades y los nombres en español.
   **Habilidad activada**.
 - Movimientos cuya potencia depende del historial del combate (Puño Furia, Homenaje
   Póstumo…): cambia la potencia en el botón ⚙ del movimiento.
+
+## Integrarla en la web de Stellar
+
+El menú, la cabecera y el pie están en `index.html`; si la web ya tiene los suyos, se
+quitan esos bloques. El logo y el mapa se cargan desde `web.stellarmc.pro`.
